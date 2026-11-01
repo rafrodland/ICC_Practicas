@@ -4,7 +4,7 @@ public class CotizadorPines{
 	String cliente1 = "Robbie Valentino";
 	double precioCliente1 = 12899;
 	int plazoMeses = 21;
-	char clasificacionCliente1 = 'E';
+	char clasificacionCliente1 = 'R';
 	double tasaAnual;
 	//12899,21, datos originales para que no se me olvide
 
